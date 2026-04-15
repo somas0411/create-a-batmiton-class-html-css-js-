@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badminton Score Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scoreboard">
+        <h2>Match Tracker</h2>
+        <div class="players">
+            <div class="player" id="p1-area">
+                <h3 id="p1-name">Player 1</h3>
+                <div class="score" id="p1-score">0</div>
+                <button onclick="match.scorePoint(1)">Point P1</button>
+            </div>
+            <div class="vs">VS</div>
+            <div class="player" id="p2-area">
+                <h3 id="p2-name">Player 2</h3>
+                <div class="score" id="p2-score">0</div>
+                <button onclick="match.scorePoint(2)">Point P2</button>
+            </div>
+        </div>
+        <button class="reset" onclick="match.reset()">Reset Match</button>
+        <p id="status">Game in progress...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
